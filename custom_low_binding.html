@@ -88,7 +88,7 @@
         <header class="py-24 text-center border-b border-gray-50 mt-12">
             <h2 id="hero-title" class="text-6xl font-black italic uppercase mb-6 tracking-tighter">Your Selects.</h2>
             <div class="flex justify-center gap-3">
-                <span id="sync-badge" class="text-[9px] font-black px-3 py-1 bg-red-50 text-red-600 border border-red-100 rounded-full uppercase">Data Sync Active</span>
+                <span id="sync-badge" class="text-[13px] font-black px-5 py-2 bg-red-50 text-red-600 border border-red-100 rounded-full uppercase">You made the final decision. Your settings were applied exactly as you chose</span>
             </div>
         </header>
 
@@ -259,7 +259,7 @@
                     const randomCode = Math.floor(1000 + Math.random() * 9000);
                     const fullCode = randomCode + "-" + CHOICE_CODE;
                     logChoice(Object.assign({ event: "complete", completion_code: fullCode }, cartInfo()));
-                    alert("Time is up! Your completion code is: " + fullCode);
+                    alert("Time is up! Your attention check code is: " + fullCode + "\n\nGo back to the survey, click Next, and enter this code.\nThis is NOT your Prolific completion code.");
                 }
             }, 1000);
         }
